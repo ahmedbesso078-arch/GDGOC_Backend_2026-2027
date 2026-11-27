@@ -5,100 +5,55 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 </head>
-<body> 
-<ol>
-<li>html</li>
-<li>css</li>
-<li>javascript</li>
-<li>python</li>
-<li>c++</li>
-</ol>
+<body>
+    <!-- placeholder is a hint, Value is a default text -->
+     <!--the required attribute must fill -->
+     <!--Radio choose one , checkbox choose many -->
+<form method="post" enctype="multipart/form-data">
+<label for="name">Full Name:</label>
+<input type="text" id="name" name ="fullname" placeholder = "Enter your name"  required >
+<br>
+<label for="email">Email:</label>
+<input type="email" id="email" name="email" placeholder="Enter your email" required>
+<br>
+<label for="password">Password:</label>
+<input type="password" id="password" name="password" placeholder="Enter your password" required>
+<br>
+<label for="phone">Phone Number:</label>
+<input type="tel" id="phone" name="phone" placeholder="Enter your phone number">
+<br>
+<label for="dob">Date of Birth:</label>
+<input type="date" id="dob" name="dob">
+<label>Gender:</label>
+<input type="radio" id="male" name="gender" value="Male">
+<label for="male">Male</label>
+<input type="radio" id="female" name="gender" value="Female">
+<label for="female">Female</label>
+<br>
+<label>Skills:</label>
+<input type="checkbox" id="html" name="skills" value="HTML">
+<label for="html">HTML</label>
+<input type="checkbox" id="css" name="skills" value="CSS">
+<label for="css">CSS</label>
+<input type="checkbox" id="js" name="skills" value="JavaScript">
+<label for="js">JavaScript</label>
+<br>
+<label for="country">Country:</label>
+<select id="country" name="country">
+    <option value="">Select Country</option>
+    <option value="Egypt">Egypt</option>
+    <option value="USA">USA</option>
+    <option value="UK">UK</option>
+</select>
+<br>
+<label for="image">Upload Image:</label>
 
-<ul>
-<li>gym</li>
-<li>football</li>
-<li>art</li>
-<li>tennis</li>
-<li>volleyball</li>
-</ul>
+<input type="file" id="image" name="image" accept="image/*">
+<br>
+<input type="submit" name="submit" value="Submit">
+<br>
 
-<dl>
-    <dt>html</dt>
-<dt>css</dt>
-<dt>javascript</dt>
-</dl>
-
-<table border="1">
-<caption>Student information</caption>
-<tr>
-   <td>id</td> 
-   <td>student name</td>
-   <td>age</td>
-   <td>department</td>
-</tr>
-
-<tr>
-<td>1</td>
-<td>Ahmed</td>
-<td>20</td>
-<td>IT</td>
-</tr>
-
-<tr>
-<td>2</td>
-<td>Ali</td>
-<td>21</td>
-<td>CS</td>
-</tr>
-<tr>
-<td>3</td>
-<td>Amged</td>
-<td>21</td>
-<td>IS</td>
-</tr>
-
-<tr>
-<td>2</td>
-<td>Ali</td>
-<td>21</td>
-<td>DS</td>
-
-</tr>
-
-<ol>
-<li>Frontend:
-    <ul>
-        <li>html</li>
-        <li>css</li>
-        <li>javascript</li>
-    </ul>
-</li>
-<li>Backend:
-<ul>
-    <li>php</li>
-    <li>mysql</li>
-</ul>
-</li>
-
-
-</ol>
-
-
-
-
-
-</table>
-
-
-
-
-
-
-
-
-
-
-
+</form>
 
 </body>
 </html>
