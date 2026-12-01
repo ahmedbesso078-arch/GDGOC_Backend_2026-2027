@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" >
+</head>
+<body>
+
+<h1> css selector and combinators </h1>
+
+    <div >
+  <h2>Basic Selectors</h2>
+
+ <p class="text">This is a class selector</p>
+ <p id="special">This is an id selector</p>
+   <h3> grouping Selector  </h3>
+</div>
+
+    <div>
+ <h2>Child Combinator</h2>
+ <div class="parent">
+<p>Direct child paragraph</p>
+    <div>Direct child div</div>
+   <span>Direct child span</span>
+</div>
+</div>
+    <div>
+ <h2>Adjacent Sibling</h2>
+  <div class="adjacent">
+    <h2>Heading</h2>
+ <p>First paragraph after h2</p>
+    <div> div 1</div>
+  <div> div 2</div>
+    </div>
+
+</div>
+    <div>
+   <h2>General Sibling</h2>
+  <div class="general">
+   <h2>Heading</h2>
+  <p>First paragraph</p>
+ <p>Second paragraph</p>
+
+  <div class="start">Starting div</div>
+  <div> div 1 after starting div</div>
+  <div> div 2 after starting div</div>
+
+  <h3>Span Heading</h3>
+ <span> span 1</span>
+ <span> span 2</span>
+
+</div>
+    </div>
+    <div>
+    <h2>first child and last child</h2>
+<div class="items">
+
+ <div>Child 1</div>
+<div>Child 2</div>
+<div>Child 3</div>
+<div>Child 4</div>            
+<div>Child 5</div>
+ </div>
+
+
+ </div>
+
+</body>
+</html>
